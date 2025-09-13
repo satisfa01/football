@@ -1,0 +1,119 @@
+body{
+  background-color: rgba(253, 208, 208, 0.973);
+}
+.box_0{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px; /* adds breathing room left/right */
+}
+.back_button, .home_button{
+  background-color: rgb(252, 155, 155);
+  color: rgb(0, 0, 0);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-style: oblique;  
+}
+.back_button:hover, .home_button:hover{
+  opacity: 0.8;
+}
+.back_button:active, .home_button:active{
+  opacity: 0.5;
+}
+.box_1{
+  display: flex;
+  justify-content: center;
+  
+}
+.image_1 {
+  width: 90%;       /* instead of fixed 300px */
+  max-width: 350px; /* still looks good on big screen */
+  height: auto;     /* keeps aspect ratio */
+  object-fit: cover;
+  border: 3px solid rgb(255, 236, 209);
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgb(255, 234, 210), 0 0 40px rgb(255, 115, 110);
+  margin-bottom: 15px;
+  margin-top: 100px;
+}
+
+.box_2{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+.box_3{
+  display: flex;
+  justify-content: center;
+  font-size: 5vw;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(233, 17, 35);
+  font-style: italic;
+  font-weight: bold;
+  padding: 0 10px;
+}
+button{
+  width: auto;
+  height: 30px;
+  min-width: 70px;     /* doesn’t shrink too small */
+  padding: 10px 15px;  /* tap friendly */
+  font-size: 4vw;      /* scales with screen */
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;  
+  border-radius: 10px;
+  border:none;
+  cursor: pointer;  
+}
+button:hover{
+  opacity: 0.8;
+}
+button:active{
+  opacity: 0.5;
+}
+
+
+
+
+.yes{
+  background-color: rgb(0, 255, 0);
+  color: rgb(0, 0, 0);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 14px;
+  width: 70px;
+  height: 50px;
+}
+.no{
+  background-color: rgb(255, 0, 0);
+  color: rgb(255, 255, 255);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 14px;
+  width: 70px;
+  height: 50px;
+}
+#no-btn{
+  background-color: rgb(30, 255, 1);
+  color: rgb(0, 0, 0);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 14px;
+  
+  
+}
+@media (max-width: 500px) {
+  .box_3 {
+    font-size: 20px;
+  }
+
+  .yes, .no {
+    width: 45%;
+    height: 50px;
+    font-size: 16px;
+  }
+}
